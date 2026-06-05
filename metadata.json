@@ -1,0 +1,6 @@
+{
+  "name": "Student Management System (SMS)",
+  "description": "Comprehensive Student Management System (SMS) featuring Auth registration, Student & Teacher directories, Attendance roll-calls, Grade books, Academic performance statistics, and original MySQL database schema downloads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
